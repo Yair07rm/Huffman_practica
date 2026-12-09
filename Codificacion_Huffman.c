@@ -338,9 +338,9 @@ int main(void) {
     }
     nombre_archivo[strcspn(nombre_archivo, "\r\n")] = '\0';
 
-    snprintf(ruta_entrada, sizeof(ruta_entrada), "Archivos\\%s", nombre_archivo);
-    snprintf(ruta_frecuencias, sizeof(ruta_frecuencias), "Codificacion\\frecuencias.txt");
-    snprintf(ruta_codificacion, sizeof(ruta_codificacion), "Codificacion\\codificacion.dat");
+    snprintf(ruta_entrada, sizeof(ruta_entrada), "Archivos/%s", nombre_archivo);
+    snprintf(ruta_frecuencias, sizeof(ruta_frecuencias), "Codificacion/frecuencias.txt");
+    snprintf(ruta_codificacion, sizeof(ruta_codificacion), "Codificacion/codificacion.dat");
 
     // Carga el contenido del archivo en memoria desde la carpeta de entrada
     datos = leer_todo(ruta_entrada, &len);
@@ -351,11 +351,6 @@ int main(void) {
     }
 
     printf("Peso del archivo original (%s): %zu bytes (%.2f KB)\n", ruta_entrada, len, (double)len / 1024.0);
-
-    // Quita acentos si es un archivo de texto
-    if (strstr(nombre_archivo, ".txt") != NULL) {
-        len = quitar_acentos_utf8(datos, len);
-    }
 
     // Cuenta la frecuencia de aparición de cada byte (0-255) en el archivo
     for (size_t i = 0; i < len; i++) {
@@ -435,5 +430,5 @@ int main(void) {
     printf("\nTiempo de ejecucion: %.6f segundos (%.3f ms)\n",
            tiempo_segundos, tiempo_segundos * 1000.0);
 
-    return 72;
+    return 0;
 }

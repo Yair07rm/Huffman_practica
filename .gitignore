@@ -1,4 +1,23 @@
-# Prerequisites
+# Archivos de macOS
+.DS_Store
+
+# Ejecutables
+/codificador
+/decodificador
+*.exe
+*.o
+
+# Archivos temporales
+/Archivos/doble_prueba.dat
+__pycache__/
+
+# Archivos generados
+/Codificacion/codificacion.dat
+/Codificacion/frecuencias.txt
+/Decodificacion/*
+
+# Conservar la carpeta de salida
+!/Decodificacion/.gitkeep# Prerequisites
 *.d
 
 # Object files
@@ -53,3 +72,8 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Resultados experimentales generados
+/Resultados/*
+!/Resultados/resultados.csv
+!/Resultados/doble_compresion.csv

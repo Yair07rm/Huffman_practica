@@ -1,0 +1,9 @@
+Tipo,Archivo,Original_bytes,Primera_compresion_bytes,Segunda_compresion_bytes,Compresion_adicional_pct,Compresion_total_pct,Segunda_codificacion_ms,Primera_decodificacion_ms,Segunda_decodificacion_ms,Integridad_DAT,Integridad_final
+TXT KB,prueba3.txt,406720,212464,209737,1.2835,48.4321,18.953,19.107,17.366,Correcta,Correcta
+TXT MB,texto_mb.txt,5460000,3185262,2442396,23.322,55.2675,136.774,191.586,222.641,Correcta,Correcta
+PNG KB,imagen_kb.png,65385,67691,69680,-2.9384,-6.5688,5.361,5.809,5.378,Correcta,Correcta
+PNG MB,image.png,1297247,1299561,1301875,-0.1781,-0.3568,85.447,96.809,97.481,Correcta,Correcta
+XML KB,datos_kb.xml,96024,53329,48923,8.2619,49.0513,3.697,4.303,3.904,Correcta,Correcta
+XML MB,datos_mb.xml,5440024,3007141,2666153,11.3393,50.9901,172.259,226.465,215.143,Correcta,Correcta
+PPTX KB,pruebaN.pptx,37920,38537,40196,-4.305,-6.0021,3.261,3.433,3.251,Correcta,Correcta
+PPTX MB,presentacion_mb.pptx,8192967,8175520,8177834,-0.0283,0.1847,534.084,610.776,698.374,Correcta,Correcta
